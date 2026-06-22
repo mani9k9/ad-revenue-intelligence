@@ -1,0 +1,4 @@
+Test,Chi2/T,P-Value,Significant,Lift (%)
+CTR (Chi-Square),0.0579,0.8099,False,-1.53
+CVR (Chi-Square),0.3188,0.5723,False,10.86
+Revenue/Imp (Welch T-Test),4.4173,0.0,True,-1.44
